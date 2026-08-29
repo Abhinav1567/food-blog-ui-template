@@ -1,2 +1,2 @@
 # Food Blog UI Template
-A clean and responsive food blog website interface built using HTML and CSS for practice.
+A highly attractive and multi-column user interface designed for a modern food blog. Developed to master complex grid structures, image gallery alignments, and creating seamless layouts that adapt across various screen sizes.
